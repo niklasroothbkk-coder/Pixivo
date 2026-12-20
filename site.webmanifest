@@ -1,7 +1,7 @@
 {
-  "name": "Pixivo Studios Ltd",
-  "short_name": "Pixivo Studios",
-  "description": "UK-registered company that builds, owns, and operates its own regional directory platforms across Europe.",
+  "name": "Epic Media Ltd",
+  "short_name": "Epic Media",
+  "description": "Epic Media Ltd designs and builds websites and apps for clients and develops its own digital products.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -11,13 +11,13 @@
   "lang": "en-GB",
   "icons": [
     {
-      "src": "/web-app-manifest-192x192.png",
+      "src": "/web-app-manifest-192x192.png?v=epic-media",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/web-app-manifest-512x512.png",
+      "src": "/web-app-manifest-512x512.png?v=epic-media",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"

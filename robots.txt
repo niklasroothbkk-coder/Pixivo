@@ -1,5 +1,5 @@
 # robots.txt for pixivostudios.com
-# Pixivo Studios Ltd - https://pixivostudios.com
+# Epic Media Ltd - https://pixivostudios.com
 
 User-agent: *
 Allow: /
