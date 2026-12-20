@@ -1,5 +1,5 @@
-# robots.txt for pixivostudios.com
-# Epic Media Ltd - https://pixivostudios.com
+# robots.txt for epicmedia.ltd
+# Epic Media Ltd - https://epicmedia.ltd
 
 User-agent: *
 Allow: /
@@ -36,4 +36,4 @@ User-agent: Claude-Web
 Disallow: /
 
 # Sitemap
-Sitemap: https://pixivostudios.com/sitemap.xml
+Sitemap: https://epicmedia.ltd/sitemap.xml
